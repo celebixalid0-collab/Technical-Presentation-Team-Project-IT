@@ -21,7 +21,7 @@ Replace the placeholders after publication. The YouTube URL may be unlisted.
 
 - Student's GitHub repository: `https://github.com/celebixalid0-collab/Technical-Presentation-Team-Project-IT.git`
 - Shared YouTube recording: `https://youtu.be/DWG-37JwH2Q`
-- Direct editable PowerPoint URL: `https://github.com/<COURSE-USERNAME>/<REPOSITORY>/blob/main/presentation.pptx`
+- Direct editable PowerPoint URL: `https://github.com/celebixalid0-collab/Technical-Presentation-Team-Project-IT/blob/main/presentation.pptx`
 - Local PowerPoint: [presentation.pptx](presentation.pptx)
 - PDF viewing copy: [presentation.pdf](presentation.pdf)
 - Narrated MP4: [narrated-presentation.mp4](narrated-presentation.mp4)
