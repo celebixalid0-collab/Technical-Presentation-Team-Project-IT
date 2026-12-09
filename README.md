@@ -19,7 +19,7 @@ This is the basic theory deliverable. It does not claim the 120-minute advanced 
 
 Replace the placeholders after publication. The YouTube URL may be unlisted.
 
-- Student's GitHub repository: `https://github.com/<COURSE-USERNAME>/<REPOSITORY>`
+- Student's GitHub repository: `https://github.com/celebixalid0-collab/Technical-Presentation-Team-Project-IT.git`
 - Shared YouTube recording: `https://www.youtube.com/watch?v=<VIDEO_ID>`
 - Direct editable PowerPoint URL: `https://github.com/<COURSE-USERNAME>/<REPOSITORY>/blob/main/presentation.pptx`
 - Local PowerPoint: [presentation.pptx](presentation.pptx)
